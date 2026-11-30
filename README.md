@@ -1,1 +1,1 @@
-Support for the Genesis simulator will be released in the coming months.
+We are currently integrating support for the Genesis simulator, and the source code will be released on December 15, 2026.
